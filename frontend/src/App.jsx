@@ -1,8 +1,8 @@
 import React, { useState } from "react";
-import Alunos from "./components/Aluno";
+import Alunos from "./components/Alunos";
 import Professor from "./components/Professor";
 import AlunoView from "./components/AlunoView";
-import "./App.css";
+import './App.css'
 
 export default function App() {
   const [view, setView] = useState("alunos");

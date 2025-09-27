@@ -1,5 +1,7 @@
 import React, { useState, useEffect } from "react";
 import axios from "axios";
+import '../App.css'
+
 
 export default function AlunoView() {
     const [alunos, setAlunos] = useState([]);
@@ -26,7 +28,7 @@ export default function AlunoView() {
     }
 
     return(
-        <div>
+        <div className="alunoView">
             <h2>Ver sua Nota</h2>
             <>
                 <label>Aluno:</label>{""}

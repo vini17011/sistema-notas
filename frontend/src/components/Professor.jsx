@@ -1,5 +1,7 @@
 import React, { useState, useEffect } from "react";
 import axios from "axios";
+import '../App.css'
+
 
 export default function Professor() {
     const [alunos, setAlunos] = useState([]);
@@ -36,7 +38,7 @@ export default function Professor() {
     }
 
     return (
-        <div>
+        <div className="professor">
             <>
                 <label >Aluno:</label>
                 <select value={alunoId} onChange={(e) => setAlunoId(e.target.value)}>

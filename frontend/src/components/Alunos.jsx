@@ -1,5 +1,6 @@
 import React, { useEffect, useState } from 'react'
 import axios from 'axios'
+import '../App.css'
 
 export default function Alunos({ onAlunoAded }) {
     const [alunos, setAlunos] = useState([])
@@ -27,7 +28,7 @@ export default function Alunos({ onAlunoAded }) {
     }
 
     return (
-        <div>
+        <div className='alunos'>
             <h2>Cadastro de aluno</h2>
             <input value={nome} onChange={(e) => setNome(e.target.value)} placeholder='Nome do aluno'/>
             <button onClick={adicionar}>Adicionar</button>
